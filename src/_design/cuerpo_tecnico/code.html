@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cuerpo Técnico - Alianza Handball</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Libre+Franklin:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-container": "#ac0134",
+                      "primary-container": "#081b38",
+                      "surface-container": "#201f1f",
+                      "tertiary": "#c6c6c7",
+                      "surface-variant": "#353534",
+                      "tertiary-fixed": "#e2e2e2",
+                      "on-primary-fixed": "#081b38",
+                      "on-error-container": "#ffdad6",
+                      "surface": "#131313",
+                      "tertiary-fixed-dim": "#c6c6c7",
+                      "secondary-fixed-dim": "#ffb2b7",
+                      "surface-container-high": "#2a2a2a",
+                      "primary-fixed": "#d7e2ff",
+                      "surface-container-low": "#1c1b1b",
+                      "on-primary": "#20304e",
+                      "surface-tint": "#b6c7ec",
+                      "on-secondary-fixed": "#40000e",
+                      "on-tertiary": "#2f3131",
+                      "on-tertiary-container": "#838484",
+                      "tertiary-container": "#1a1c1c",
+                      "primary-fixed-dim": "#b6c7ec",
+                      "background": "#131313",
+                      "secondary": "#ffb2b7",
+                      "surface-bright": "#393939",
+                      "on-error": "#690005",
+                      "on-secondary-container": "#ffb7bb",
+                      "inverse-primary": "#4e5e7f",
+                      "outline": "#8f9098",
+                      "primary": "#b6c7ec",
+                      "on-secondary-fixed-variant": "#92002a",
+                      "on-secondary": "#67001c",
+                      "on-surface-variant": "#c5c6ce",
+                      "error-container": "#93000a",
+                      "on-surface": "#e5e2e1",
+                      "surface-container-highest": "#353534",
+                      "error": "#ffb4ab",
+                      "on-primary-container": "#7484a6",
+                      "inverse-on-surface": "#313030",
+                      "on-primary-fixed-variant": "#364766",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "surface-container-lowest": "#0e0e0e",
+                      "secondary-fixed": "#ffdadb",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "inverse-surface": "#e5e2e1",
+                      "on-background": "#e5e2e1",
+                      "outline-variant": "#44474d",
+                      "surface-dim": "#131313"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "20px",
+                      "sm": "12px",
+                      "lg": "48px",
+                      "xl": "80px",
+                      "md": "24px",
+                      "xs": "4px",
+                      "base": "8px",
+                      "margin-desktop": "40px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg": [
+                              "Anton"
+                      ],
+                      "body-lg": [
+                              "Libre Franklin"
+                      ],
+                      "headline-lg-mobile": [
+                              "Anton"
+                      ],
+                      "headline-md": [
+                              "Anton"
+                      ],
+                      "display-lg": [
+                              "Anton"
+                      ],
+                      "body-md": [
+                              "Libre Franklin"
+                      ],
+                      "label-bold": [
+                              "Libre Franklin"
+                      ],
+                      "subtitle": [
+                              "Anton"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "48px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "36px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "80px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "subtitle": [
+                              "20px",
+                              {
+                                      "lineHeight": "24px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .diagonal-stripe {
+            position: absolute;
+            top: -10%;
+            left: -10%;
+            width: 120%;
+            height: 400px;
+            background-color: theme('colors.secondary-container');
+            opacity: 0.9;
+            transform: rotate(-20deg);
+            z-index: -1;
+            box-shadow: 0 0 50px rgba(0,0,0,0.5);
+        }
+        .brutalist-card {
+            border: 2px solid theme('colors.tertiary');
+            box-shadow: 8px 8px 0px theme('colors.secondary-container');
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .brutalist-card:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 12px 12px 0px theme('colors.secondary-container');
+        }
+    </style>
+</head>
+<body class="bg-black text-on-surface font-body-md min-h-screen flex flex-col relative overflow-x-hidden">
+<!-- Diagonal Stripe Background -->
+<div class="diagonal-stripe"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-primary-container dark:bg-primary-container border-b-2 border-secondary-container">
+<div class="flex justify-between items-center w-full px-margin-desktop max-w-full h-20">
+<div class="font-display-lg text-headline-md tracking-tighter text-on-primary uppercase">
+                ALIANZA
+            </div>
+<div class="hidden md:flex gap-gutter">
+<a class="text-secondary font-subtitle border-b-2 border-secondary pb-1 hover:bg-surface-variant/10" href="#">CUERPO TÉCNICO</a>
+<a class="text-on-primary font-subtitle hover:text-secondary-fixed-dim transition-colors hover:bg-surface-variant/10" href="#">ARANCELES</a>
+<a class="text-on-primary font-subtitle hover:text-secondary-fixed-dim transition-colors hover:bg-surface-variant/10" href="#">CONTACTO</a>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-32 pb-xl px-margin-mobile md:px-margin-desktop relative z-10">
+<header class="mb-lg">
+<h1 class="font-display-lg text-display-lg text-tertiary-fixed uppercase tracking-tighter">CUERPO TÉCNICO</h1>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<!-- Profile 1: Marcelo Gómez -->
+<article class="brutalist-card bg-primary-container flex flex-col relative overflow-hidden">
+<div class="w-full h-[500px] relative">
+<img alt="Marcelo Gómez" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCxLDnqdII70ANPZ17cP7KjEWCFemEIorEHW8qr78WdchkAWbQn5Zjl9PhS5DjDpKRGCBYwTMpNeMcmj5rAxwvQOiA1hi24tj-n2Aw3vSJMmBr2lguqVsiYpEZSvIvkTJa6OMglTGMSKWd_e0JiAJei98XkKu09wF8fxdLeVyRH4XaMw9Iw44aSIoZUL-r-p1HpcwziTvbOvjAF9gEu-6SjQgZM2BevRle57MBiOt34C-nlGWBc5a1vL1G3I-3eReX8Q"/>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-primary-container to-transparent h-32"></div>
+</div>
+<div class="p-md relative z-10 bg-primary-container border-t-2 border-tertiary">
+<div class="inline-block bg-secondary-container text-tertiary-fixed font-label-bold text-label-bold px-sm py-xs mb-sm uppercase border border-tertiary">Head Coach</div>
+<h2 class="font-headline-md text-headline-md text-tertiary-fixed uppercase mb-xs">Marcelo Gómez</h2>
+<p class="font-body-md text-body-md text-on-primary-container mb-md">Entrenador y Director Técnico en todas las categorías</p>
+<blockquote class="font-subtitle text-subtitle text-secondary border-l-4 border-secondary-container pl-sm italic">
+                        "La disciplina es el puente entre las metas y el logro."
+                    </blockquote>
+</div>
+</article>
+<!-- Profile 2: Nicolás Ruiz -->
+<article class="brutalist-card bg-primary-container flex flex-col relative overflow-hidden">
+<div class="w-full h-[500px] relative">
+<img alt="Nicolás Ruiz" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-300" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKdhih-Nkr9NLyvHD5Dltg0K9CnFWqDkVf4ad0UP_NmFe6M2Bj5mdVnuCef3lAVYaYFoQ1zIoGbT4Ed21dBUOU11UKMJawbxChXUyc38K4_z7K6pCz6tR6O0XPcZ1F-2PShuLHhQxMMB2RqTnoGWv4ciYYt4nnIZhNFRiDfB76u9nr75HAi6zY8_Ph53PFJqDhn8DBRu3AiXtuazrxhnrx3hXdRp7yeZLSUihNMDjB8UkLJaFfg-mgnMKA8o19XxfXvQ"/>
+<div class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-primary-container to-transparent h-32"></div>
+</div>
+<div class="p-md relative z-10 bg-primary-container border-t-2 border-tertiary">
+<div class="inline-block bg-secondary-container text-tertiary-fixed font-label-bold text-label-bold px-sm py-xs mb-sm uppercase border border-tertiary">Entrenador Físico / DT Suplente</div>
+<h2 class="font-headline-md text-headline-md text-tertiary-fixed uppercase mb-xs">Nicolás Ruiz</h2>
+<p class="font-body-md text-body-md text-on-primary-container mb-md">Entrenador Físico y Director Técnico Suplente</p>
+<blockquote class="font-subtitle text-subtitle text-secondary border-l-4 border-secondary-container pl-sm italic">
+                        "Forjamos atletas, formamos líderes."
+                    </blockquote>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full relative overflow-hidden bg-primary-container dark:bg-surface-container-lowest bg-[url('parquet-texture-alt')] bg-blend-overlay bg-primary-container/90 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center py-xl px-margin-desktop gap-gutter">
+<div class="font-display-lg text-headline-md text-on-primary">
+                ALIANZA
+            </div>
+<div class="flex gap-md font-label-bold text-label-bold">
+<a class="text-on-primary-container hover:text-on-primary hover:underline decoration-secondary decoration-2 transition-colors" href="#">INSTAGRAM</a>
+<a class="text-on-primary-container hover:text-on-primary hover:underline decoration-secondary decoration-2 transition-colors" href="#">FACEBOOK</a>
+<a class="text-on-primary-container hover:text-on-primary hover:underline decoration-secondary decoration-2 transition-colors" href="#">YOUTUBE</a>
+</div>
+<div class="font-body-md text-body-md text-on-primary dark:text-on-surface-variant text-center md:text-right">
+                © 2024 ALIANZA HANDBALL. TODOS LOS DERECHOS RESERVADOS.
+            </div>
+</div>
+</footer>
+</body></html>

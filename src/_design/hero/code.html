@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Alianza Handball - Forja Tu Legado</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Libre+Franklin:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#b6c7ec",
+                        "on-surface-variant": "#c5c6ce",
+                        "on-tertiary": "#2f3131",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary": "#67001c",
+                        "on-surface": "#e5e2e1",
+                        "surface-variant": "#353534",
+                        "surface": "#131313",
+                        "inverse-primary": "#4e5e7f",
+                        "surface-bright": "#393939",
+                        "tertiary": "#c6c6c7",
+                        "on-background": "#e5e2e1",
+                        "on-secondary-fixed": "#40000e",
+                        "secondary-fixed": "#ffdadb",
+                        "primary-fixed-dim": "#b6c7ec",
+                        "on-secondary-container": "#ffb7bb",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-tint": "#b6c7ec",
+                        "on-tertiary-container": "#838484",
+                        "background": "#131313",
+                        "error": "#ffb4ab",
+                        "primary-container": "#081b38",
+                        "surface-dim": "#131313",
+                        "on-primary": "#20304e",
+                        "on-secondary-fixed-variant": "#92002a",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "surface-container": "#201f1f",
+                        "on-primary-container": "#7484a6",
+                        "on-error": "#690005",
+                        "inverse-on-surface": "#313030",
+                        "tertiary-container": "#1a1c1c",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-primary-fixed-variant": "#364766",
+                        "secondary-fixed-dim": "#ffb2b7",
+                        "on-primary-fixed": "#081b38",
+                        "secondary-container": "#ac0134",
+                        "surface-container-low": "#1c1b1b",
+                        "outline-variant": "#44474d",
+                        "surface-container-high": "#2a2a2a",
+                        "secondary": "#ffb2b7",
+                        "outline": "#8f9098",
+                        "surface-container-highest": "#353534",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e5e2e1",
+                        "primary-fixed": "#d7e2ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "48px",
+                        "xl": "80px",
+                        "margin-mobile": "16px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "base": "8px",
+                        "margin-desktop": "40px",
+                        "gutter": "20px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Libre Franklin"],
+                        "headline-lg": ["Anton"],
+                        "display-lg": ["Anton"],
+                        "subtitle": ["Anton"],
+                        "headline-lg-mobile": ["Anton"],
+                        "headline-md": ["Anton"],
+                        "body-md": ["Libre Franklin"],
+                        "label-bold": ["Libre Franklin"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "48px", "fontWeight": "400" }],
+                        "display-lg": ["80px", { "lineHeight": "80px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "subtitle": ["20px", { "lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["36px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-bold": ["14px", { "lineHeight": "16px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+.brutalist-border {
+    box-shadow: 8px 8px 0 0 var(--tw-colors-secondary-container);
+}
+.brutalist-border-image {
+    box-shadow: -12px 12px 0 0 var(--tw-colors-primary-container);
+}
+.diagonal-band {
+    transform: rotate(-35deg);
+}
+.text-outline {
+    -webkit-text-stroke: 2px var(--tw-colors-surface-variant);
+    color: transparent;
+}
+/* Dropdown transition */
+#category-dropdown {
+    transition: all 0.2s ease-out;
+    transform-origin: top
+}
+#category-dropdown.hidden-dropdown {
+    opacity: 0;
+    transform: scaley(0);
+    pointer-events: none
+}
+</style>
+</head>
+<body class="bg-surface text-on-background font-body-md min-h-screen flex flex-col antialiased" data-mode="connect">
+<!-- TopNavBar (Shared Component) -->
+<nav class="bg-surface dark:bg-surface fixed top-0 w-full z-50 border-b-4 border-secondary-container">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop max-w-full h-20">
+<!-- Brand -->
+<a class="font-display-lg text-headline-md tracking-tighter text-on-background uppercase" href="#">
+                ALIANZA
+            </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-background p-2 border-2 border-on-background">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<!-- Desktop Nav Links -->
+<ul class="hidden md:flex gap-gutter items-center">
+<li>
+<a class="text-on-background font-subtitle hover:bg-secondary-container hover:text-on-background transition-colors border-2 border-transparent hover:border-on-background px-4 py-2" href="#">
+                        CUERPO TÉCNICO
+                    </a>
+</li>
+<li>
+<a class="text-on-background font-subtitle hover:bg-secondary-container hover:text-on-background transition-colors border-2 border-transparent hover:border-on-background px-4 py-2" href="#">
+                        ARANCELES
+                    </a>
+</li>
+<li>
+<a class="text-on-background font-subtitle hover:bg-secondary-container hover:text-on-background transition-colors border-2 border-transparent hover:border-on-background px-4 py-2" href="#">
+                        CONTACTO
+                    </a>
+</li>
+</ul>
+</div>
+</nav>
+<!-- Hero Section -->
+<main class="flex-grow pt-20 relative overflow-hidden flex flex-col min-h-screen bg-surface">
+<!-- Large Background Text -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none z-0 overflow-hidden opacity-20">
+<h1 class="font-display-lg text-[20vw] text-outline uppercase whitespace-nowrap leading-none select-none">ALIANZA</h1>
+</div>
+<!-- Aggressive Diagonal Slash -->
+<div class="absolute top-1/4 -left-1/4 w-[150%] h-48 bg-secondary-container diagonal-band z-0 pointer-events-none opacity-80"></div>
+<div class="absolute -bottom-20 -right-1/4 w-[100%] h-32 bg-primary-container diagonal-band z-0 pointer-events-none opacity-50"></div>
+<!-- Content Container -->
+<div class="relative z-10 w-full max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-center min-h-[calc(100vh-5rem)] px-margin-mobile md:px-margin-desktop py-xl gap-8 md:gap-0">
+<!-- Text Content -->
+<div class="w-full md:w-3/5 flex flex-col justify-center text-left h-full relative z-20 order-2 md:order-1 mt-8 md:mt-0">
+<div class="bg-surface/90 border-4 border-on-background p-6 md:p-8 inline-block max-w-2xl brutalist-border relative z-20 -mr-0 md:-mr-12">
+<h1 class="font-display-lg text-[3rem] md:text-[5rem] leading-[0.9] text-on-background uppercase mb-4 break-words">
+                FORJA TU LEGADO
+            </h1>
+<h2 class="font-display-lg text-[2.5rem] md:text-[4rem] leading-none text-secondary-container uppercase mb-6 bg-on-background inline-block px-4 py-2 -ml-4 shadow-[4px_4px_0_0_#131313]">
+                ALIANZA HANDBALL
+            </h2>
+<p class="font-body-lg text-body-lg text-on-background mb-8 max-w-md bg-surface p-2 border-l-4 border-secondary-container">
+                Élite, disciplina y garra. Buscamos talento para Juveniles, Juniors y Primera.
+            </p>
+<!-- CTA with Dropdown -->
+<div class="relative inline-block w-full md:w-auto mt-4">
+<button class="w-full md:w-auto bg-secondary-container text-on-background font-display-lg text-[1.5rem] md:text-[2rem] px-8 py-4 border-4 border-on-background shadow-[8px_8px_0_0_#e5e2e1] uppercase tracking-widest hover:bg-on-background hover:text-surface transition-colors flex items-center justify-center gap-2 rounded-none" id="cta-button">
+                    ÚNETE A TU CATEGORÍA
+                    <span class="material-symbols-outlined text-4xl" data-icon="arrow_drop_down">arrow_drop_down</span>
+</button>
+<!-- Dropdown Menu -->
+<ul class="absolute w-full top-full mt-4 bg-surface border-4 border-on-background z-50 hidden-dropdown shadow-[8px_8px_0_0_#ac0134]" id="category-dropdown">
+<li><a class="block px-md py-sm font-label-bold text-label-bold text-on-background hover:bg-secondary-container transition-colors border-b-4 border-on-background" href="#">Juveniles (2008 - 2009)</a></li>
+<li><a class="block px-md py-sm font-label-bold text-label-bold text-on-background hover:bg-secondary-container transition-colors border-b-4 border-on-background" href="#">Juniors (2005 - 2007)</a></li>
+<li><a class="block px-md py-sm font-label-bold text-label-bold text-on-background hover:bg-secondary-container transition-colors" href="#">Mayores (2004 y anteriores)</a></li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Image -->
+<div class="w-full md:w-2/5 relative z-10 flex justify-center md:justify-end order-1 md:order-2">
+<div class="w-full max-w-[400px] md:max-w-[500px] aspect-[4/5] border-8 border-secondary-container brutalist-border-image overflow-hidden rotate-3 bg-surface p-2">
+<img alt="Handball Player in action" class="object-cover object-[center_30%] w-full h-full grayscale-[20%] contrast-125 mix-blend-luminosity hover:mix-blend-normal hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgL5jmYc9Zd1hFUz0Us0IhID397p1Qi5FOifUTAE9prDRaWDy-pIY2yEq0qitTtRk5Nyrqz5YFlcXp458UHc-vQ1iImuX2c07fJTX4zMQkKw4-JZRtBG45HYHq8LkxRGNVm3bzKaUGOJhd77mHFlF5grfG4zgl9gTEh4IQH-aDG4V-3sHCFALKeWsSWD8hel5XceSdfzZjSz7sOlocGqZ30i3BBDMUg6B4YYiP5azyugPXq3F7uTZ_lyPm_6LTWvevZw"/>
+</div>
+</div>
+</div>
+</main>
+<script>
+        // Dropdown toggle logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const button = document.getElementById('cta-button');
+            const dropdown = document.getElementById('category-dropdown');
+            
+            button.addEventListener('click', (e) => {
+                e.stopPropagation();
+                dropdown.classList.toggle('hidden-dropdown');
+            });
+
+            // Close when clicking outside
+            document.addEventListener('click', (e) => {
+                if (!button.contains(e.target) && !dropdown.contains(e.target)) {
+                    dropdown.classList.add('hidden-dropdown');
+                }
+            });
+        });
+    </script>
+</body></html>

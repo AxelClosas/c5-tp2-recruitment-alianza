@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ALIANZA HANDBALL - Forja Tu Legado</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Anton (Impact-like) & Libre Franklin -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Libre+Franklin:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#1a1c1c",
+                        "outline-variant": "#44474d",
+                        "secondary-fixed": "#ffdadb",
+                        "on-secondary-fixed-variant": "#92002a",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-container": "#ffb7bb",
+                        "inverse-surface": "#e5e2e1",
+                        "background": "#131313",
+                        "tertiary": "#c6c6c7",
+                        "surface-variant": "#353534",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "on-primary-fixed-variant": "#364766",
+                        "error": "#ffb4ab",
+                        "primary-fixed-dim": "#b6c7ec",
+                        "surface-container-low": "#1c1b1b",
+                        "on-primary-fixed": "#081b38",
+                        "surface-tint": "#b6c7ec",
+                        "on-secondary-fixed": "#40000e",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "surface": "#131313",
+                        "primary-fixed": "#d7e2ff",
+                        "on-secondary": "#67001c",
+                        "on-error": "#690005",
+                        "on-background": "#e5e2e1",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-highest": "#353534",
+                        "outline": "#8f9098",
+                        "primary-container": "#081b38",
+                        "primary": "#b6c7ec",
+                        "inverse-primary": "#4e5e7f",
+                        "on-primary": "#20304e",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-bright": "#393939",
+                        "on-tertiary": "#2f3131",
+                        "error-container": "#93000a",
+                        "secondary-container": "#ac0134",
+                        "inverse-on-surface": "#313030",
+                        "on-error-container": "#ffdad6",
+                        "surface-container": "#201f1f",
+                        "on-primary-container": "#7484a6",
+                        "on-tertiary-container": "#838484",
+                        "secondary-fixed-dim": "#ffb2b7",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-surface-variant": "#c5c6ce",
+                        "secondary": "#ffb2b7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "80px",
+                        "gutter": "20px",
+                        "md": "24px",
+                        "xs": "4px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px",
+                        "lg": "48px",
+                        "sm": "12px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "label-bold": ["Libre Franklin"],
+                        "headline-lg-mobile": ["Anton"],
+                        "display-lg": ["Anton"],
+                        "body-lg": ["Libre Franklin"],
+                        "headline-md": ["Anton"],
+                        "body-md": ["Libre Franklin"],
+                        "headline-lg": ["Anton"],
+                        "subtitle": ["Anton"]
+                    },
+                    "fontSize": {
+                        "label-bold": ["14px", { "lineHeight": "16px", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["36px", { "lineHeight": "36px", "fontWeight": "400" }],
+                        "display-lg": ["80px", { "lineHeight": "80px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-md": ["32px", { "lineHeight": "32px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "48px", "fontWeight": "400" }],
+                        "subtitle": ["20px", { "lineHeight": "24px", "letterSpacing": "0.05em", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Brutalist Hard Shadows & Accents */
+        .brutalist-shadow {
+            box-shadow: 8px 8px 0px 0px #ac0134;
+        }
+        .brutalist-shadow-blue {
+            box-shadow: 8px 8px 0px 0px #081b38;
+        }
+        .brutalist-border {
+            border: 4px solid #e5e2e1;
+        }
+        
+        /* Continuous Diagonal Flow */
+        .diagonal-stripe-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .diagonal-stripe-red {
+            position: absolute;
+            background-color: rgba(172, 1, 52, 0.9); /* secondary-container */
+            width: 200%;
+            height: 300px;
+            transform: rotate(-20deg);
+            transform-origin: top left;
+        }
+        .diagonal-stripe-blue {
+            position: absolute;
+            background-color: rgba(8, 27, 56, 0.9); /* primary-container */
+            width: 200%;
+            height: 200px;
+            transform: rotate(-20deg);
+            transform-origin: top left;
+        }
+    </style>
+</head>
+<body class="bg-black text-on-background relative overflow-x-hidden min-h-screen" style="background-color: #000000;">
+<!-- Global Diagonal Stripes Background -->
+<!-- MAIN WRAPPER to ensure content sits above absolute background stripes -->
+<div class="relative z-10">
+<!-- TopNavBar Component -->
+<header class="fixed top-0 w-full z-50 bg-primary-container dark:bg-primary-container border-b-2 border-secondary-container flex justify-between items-center px-margin-desktop h-20">
+<div class="font-display-lg text-headline-md tracking-tighter text-on-primary uppercase">
+                ALIANZA
+            </div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex gap-md items-center">
+<a class="text-on-primary font-subtitle hover:text-secondary-fixed-dim transition-colors hover:bg-surface-variant/10 px-sm py-xs" href="#cuerpo-tecnico">
+                    CUERPO TÉCNICO
+                </a>
+<a class="text-on-primary font-subtitle hover:text-secondary-fixed-dim transition-colors hover:bg-surface-variant/10 px-sm py-xs" href="#aranceles">
+                    ARANCELES
+                </a>
+<a class="text-on-primary font-subtitle hover:text-secondary-fixed-dim transition-colors hover:bg-surface-variant/10 px-sm py-xs" href="#contacto">
+                    CONTACTO
+                </a>
+</nav>
+<!-- Mobile Menu Icon (Placeholder for interaction) -->
+<button class="md:hidden text-on-primary p-sm hover:bg-surface-variant/10">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">menu</span>
+</button>
+</header>
+<!-- Spacer for Fixed Header -->
+<div class="h-20 w-full"></div>
+<!-- 1. HERO SECTION -->
+<!-- 2. CUERPO TÉCNICO SECTION -->
+<!-- 3. ARANCELES SECTION -->
+<section class="relative w-full py-xl px-margin-mobile md:px-margin-desktop" id="aranceles">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-xl relative">
+<h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-on-background uppercase tracking-tighter" style="color: #f2f2f2; font-family: 'Anton', sans-serif;">ARANCELES</h2>
+<!-- Brutalist Price Badge -->
+<div class="relative inline-block mt-md transform -rotate-3">
+<div class="absolute inset-0 bg-primary-container translate-x-2 translate-y-2 pointer-events-none"></div>
+<div class="relative bg-secondary-container brutalist-border py-sm px-lg z-10">
+<span class="font-display-lg text-headline-lg md:text-display-lg text-on-background whitespace-nowrap">$5.000 / MES</span>
+</div>
+<!-- Sticker -->
+<div class="absolute -top-6 -right-10 bg-black text-on-background border-2 border-secondary font-label-bold text-label-bold px-sm py-xs transform rotate-12 z-20 brutalist-shadow">
+                            PRIMER MES BONIFICADO
+                        </div>
+</div>
+</div>
+<!-- Categories List (Bento-ish Grid) -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-md">
+<!-- Juveniles -->
+<div class="bg-surface-container-high p-md brutalist-border hover:bg-surface-container-highest transition-colors flex flex-col justify-between border-l-8 border-l-primary-container">
+<h4 class="font-headline-md text-headline-md text-on-background uppercase mb-sm" style="color: #f2f2f2; font-family: 'Anton', sans-serif;">JUVENILES</h4>
+<ul class="font-body-md text-body-md text-on-surface-variant space-y-2 border-t border-outline-variant/30 pt-sm">
+<li class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Entrenamiento 3x semana
+                            </li>
+<li class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Liga Formativa
+                            </li>
+</ul>
+</div>
+<!-- Juniors -->
+<div class="bg-surface-container-high p-md brutalist-border hover:bg-surface-container-highest transition-colors flex flex-col justify-between border-l-8 border-l-secondary-container transform sm:-translate-y-4">
+<h4 class="font-headline-md text-headline-md text-on-background uppercase mb-sm" style="color: #f2f2f2; font-family: 'Anton', sans-serif;">JUNIORS</h4>
+<ul class="font-body-md text-body-md text-on-surface-variant space-y-2 border-t border-outline-variant/30 pt-sm">
+<li class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Entrenamiento 4x semana
+                            </li>
+<li class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Liga Competitiva
+                            </li>
+</ul>
+</div>
+<!-- Mayores -->
+<div class="bg-surface-container-high p-md brutalist-border hover:bg-surface-container-highest transition-colors flex flex-col justify-between border-l-8 border-l-primary-container">
+<h4 class="font-headline-md text-headline-md text-on-background uppercase mb-sm" style="color: #f2f2f2; font-family: 'Anton', sans-serif;">MAYORES</h4>
+<ul class="font-body-md text-body-md text-on-surface-variant space-y-2 border-t border-outline-variant/30 pt-sm">
+<li class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Entrenamiento Diario
+                            </li>
+<li class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                                Primera División
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. CONTACTO SECTION -->
+<!-- Footer Component -->
+<footer class="w-full relative overflow-hidden bg-primary-container dark:bg-surface-container-lowest bg-[url('parquet-texture-alt')] bg-blend-overlay bg-primary-container/90 flex flex-col md:flex-row justify-between items-center py-xl px-margin-desktop gap-gutter border-t-4 border-outline-variant">
+<div class="font-display-lg text-headline-md text-on-primary uppercase text-center md:text-left">
+                ALIANZA
+            </div>
+<div class="font-body-md text-body-md text-on-primary dark:text-on-surface-variant text-center order-3 md:order-2 mt-md md:mt-0">
+                © 2024 ALIANZA HANDBALL. TODOS LOS DERECHOS RESERVADOS.
+            </div>
+<div class="flex gap-md font-label-bold text-label-bold order-2 md:order-3 mt-md md:mt-0">
+<a class="text-on-primary-container hover:text-on-primary hover:underline decoration-secondary decoration-2 uppercase transition-all" href="#">INSTAGRAM</a>
+<a class="text-on-primary-container hover:text-on-primary hover:underline decoration-secondary decoration-2 uppercase transition-all" href="#">FACEBOOK</a>
+<a class="text-on-primary-container hover:text-on-primary hover:underline decoration-secondary decoration-2 uppercase transition-all" href="#">YOUTUBE</a>
+</div>
+</footer>
+</div>
+</body></html>
